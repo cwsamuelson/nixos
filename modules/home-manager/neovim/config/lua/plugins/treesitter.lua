@@ -3,7 +3,7 @@ return {
   build = ":TSUpdate",
   event = { "BufReadPre", "BufNewFile" },
   config = function()
-    require("nvim-treesitter.config").setup({
+    require("nvim-treesitter").setup({
       ensure_installed = { "lua", "python", "cpp" },
       auto_install = true,
       highlight = {
