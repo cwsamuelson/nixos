@@ -145,7 +145,7 @@ with lib;
   # Hard-coded test: verify WSL doesn't have desktop manager configured
   testWslNoDesktopManager =
     let
-      wslConfigs = filter (name: hasPrefix "wsl-" name) (attrNames nixosConfigurations);
+      wslConfigs = filter (name: hasPrefix "wsl" name) (attrNames nixosConfigurations);
       checkNoDesktop = name:
         nixosConfigurations.${name}.config.desktopmanager.enable == null;
     in

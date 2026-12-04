@@ -6,7 +6,7 @@ let
   chosenEngine = with pkgs; {
     "aflplusplus" = aflplusplus;
     "honggfuzz" = honggfuzz;
-    "libfuzzer" = lubfuzzer;
+    "libfuzzer" = libfuzzer;
   }.${cfg.engine};
 in
 {
@@ -22,7 +22,7 @@ in
     };
 
     engine = mkOption {
-      type = types.enum [ 
+      type = types.enum [
         "aflplusplus"
         "honggfuzz"
         "libfuzzer"

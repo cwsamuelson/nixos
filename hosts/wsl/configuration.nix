@@ -5,6 +5,9 @@
     #nixos-wsl.nixosModules.wsl
   ];
 
+  # WSL has no physical display; GUI apps go through WSLg, not an in-VM Xorg stack.
+  services.xserver.enable = false;
+
   wsl = {
     enable = true;
     #nativeSystemd =

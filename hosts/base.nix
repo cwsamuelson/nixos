@@ -1,7 +1,6 @@
 { config, lib, pkgs, host, users, ... }: {
   nixpkgs.config.allowUnfree = true;
 
-  fuzzing.enable = true;
   cntnr.enable = true;
 
   networks = {
@@ -51,7 +50,7 @@
 
   services = {
     xserver = {
-      enable = true;
+      enable = lib.mkDefault true;
 
       # Configure keymap in X11
       xkb = {
