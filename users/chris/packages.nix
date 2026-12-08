@@ -1,4 +1,5 @@
-{ pkgs, ... }: {
+{ pkgs, ... }:
+{
   home.packages = with pkgs; [
     age
     age-plugin-yubikey
@@ -6,16 +7,12 @@
     # UI
     firefox
     gitkraken
-    jetbrains-toolbox
-    icu # in support of CLion..
     obsidian
 
     # dev
     stdman
     tre-command
-    devbox
     devenv
-    copier
     witr
 
     # regex101.com substitutes:

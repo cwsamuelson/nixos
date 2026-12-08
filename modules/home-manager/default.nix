@@ -1,16 +1,17 @@
 {
   imports = [
+    ./jetbrains.nix
     ./direnv.nix
     ./fzf.nix
     ./git.nix
     ./gpg.nix
-    ./home-manager.nix
     ./home.nix
+    ./home-manager.nix
     ./kitty.nix
     ./mail.nix
     ./neovim
     ./nix-your-shell.nix
-    ./ranger
+    ./ranger.nix
     ./shells
     ./tmux.nix
     ./todoman.nix

@@ -12,4 +12,17 @@
       "dialout"
     ];
   };
+
+  # hypothetical..
+  # brittany = {
+  #   name = "Brittany Samuelson";
+  #   email =  "bbauereis@live.com";
+  #   stateVersion = "26.05";
+  #   uid = 1001;
+  #   gid = 1001;
+  #   groups = [
+  #     "networkmanager"
+  #     "dialout"
+  #   ];
+  # };
 }

@@ -20,6 +20,7 @@ packagesModule // {
   fzf.enable = true;
   git.enable = true;
   gpg.enable = true;
+  jetbrains.enable = true;
   kitty.enable = true;
   mail.enable = true;
   nys.enable = false;
@@ -33,9 +34,10 @@ packagesModule // {
     };
 
     sessionVariables = {
-      CONAN_PASSWORD="demo";
-      CONAN_LOGIN_USERNAME="demo";
+      # CONAN_PASSWORD="demo";
+      # CONAN_LOGIN_USERNAME="demo";
       DIRENV_LOG_FORMAT="";
+      DEVENV_LOG_FORMAT=""; # not sure if this is real..
     };
 
     # color=always can cause problems sometimes :(
@@ -67,7 +69,7 @@ packagesModule // {
       # -I skip binary files
       # -n include line numbers
       # -i case insensitive
-      grep = "grep -Ini --color=always --exclude-dir={.git,.venv,.devbox,.devenv,build,.obsidian,.conan,.conan2,.svn}";
+      grep = "grep -Ini --color=always --exclude-dir={.git,.venv,.devbox,.devenv,build,.obsidian,.conan,.conan2,.svn,.direnv,build}";
       oops = "sudo $(history -p !!)";
       cat = "${bat}/bin/bat --wrap=never";
       slowcat = "pv -l -L 5 -q";
