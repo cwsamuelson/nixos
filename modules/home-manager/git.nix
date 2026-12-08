@@ -56,7 +56,12 @@ in
 
         lfs.enable = true;
 
-        ignores = [];
+        ignores = [
+          ".devenv"
+          "build"
+          ".conan"
+          ".direnv"
+        ];
       };
 
       difftastic = {
