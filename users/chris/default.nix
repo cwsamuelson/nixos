@@ -20,7 +20,7 @@ packagesModule // {
   fzf.enable = true;
   git.enable = true;
   gpg.enable = true;
-  jetbrains.enable = true;
+  # jetbrains.enable = true;
   kitty.enable = true;
   mail.enable = true;
   nys.enable = false;

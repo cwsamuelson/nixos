@@ -58,7 +58,7 @@ in
 
         ignores = [
           ".devenv"
-          "build"
+          # "build"
           ".conan"
           ".direnv"
         ];

@@ -31,6 +31,9 @@ in
     services.gpg-agent = {
       enable = true;
 
+      defaultCacheTtl = 12 * 60 * 60;
+      maxCacheTtl = 12 * 60 * 60;
+
       enableSshSupport = true;
       enableScDaemon = true;
 
